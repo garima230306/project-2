@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color:black;
+}
+.main{
+
+    height:70vh;
+    width:100%;
+    background-image:url("netflix.jpg");
+    position:relative;
+    background-position:center center;
+    background-repeat:no-repeat;
+    background-size:max(1200px,100vw);
+}
+.main.box{
+    height:70vh;
+    width:100%;
+    opacity:0.44;
+    position:absolute;
+    top:0;
+    background-color:black;
+}
+nav{
+    max-width:80vh;
+    display:flex;
+    justify-content:space-between;
+    margin:auto;
+    align-items:center;
+    height:62px;
+    align-items:center;
+}
+nav img{
+    color:red;
+    width:114px;
+    position:relative;
+    z-index:10;
+}
+nav button{
+    z-index:10;
+    position:relative;
+}
+.hero{
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    position:relative;
+    color:yellow;
+    font-family:Arial, Helvetica, sans-serif;
+    gap:23px;
+
+}
+.hero>:nth-child(1){
+    font-weight:bolder;
+    font-size:48px;
+}
+.hero> :nth-child(2){
+    font-weight:400;
+    font-size:24px;
+}
+.hero>:nth-child(3){
+    font-weight:400;
+    font-size:20px;
+}
+.separation{
+    height:11px;
+    background-color:gray;
+
+}
+.hero>:nth-child(4){
+    height:400px;
+    background-color:black;
+    margin:40px;
+    padding:20px;
+    
+}
